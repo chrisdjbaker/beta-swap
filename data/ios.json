@@ -1,1 +1,121 @@
-[]
+[
+  {
+    "slug": "surfdna",
+    "name": "SurfDNA",
+    "category": "Sports",
+    "desc": "Private surf logbook: sessions, quiver, spots, stats and board matching.",
+    "appstore": "https://apps.apple.com/app/id6840995097"
+  },
+  {
+    "slug": "dialedrc",
+    "name": "DialedRC",
+    "category": "Auto & Vehicles",
+    "desc": "RC racing garage: setups, gearing, lap times, batteries and run log — offline.",
+    "appstore": "https://apps.apple.com/app/id6840999684"
+  },
+  {
+    "slug": "rotorbook",
+    "name": "RotorBook",
+    "category": "Tools",
+    "desc": "FPV flight log, LiPo battery health, maintenance & build specs for drone pilots.",
+    "appstore": "https://apps.apple.com/app/id6841006025"
+  },
+  {
+    "slug": "castkeep",
+    "name": "CastKeep",
+    "category": "Sports",
+    "desc": "Fishing catch log, tackle box, solunar bite forecast and tournament cull.",
+    "appstore": "https://apps.apple.com/app/id6840990363"
+  },
+  {
+    "slug": "tankkeep",
+    "name": "TankKeep",
+    "category": "Lifestyle",
+    "desc": "Aquarium logbook: water parameters, livestock, dosing and maintenance. Offline.",
+    "appstore": "https://apps.apple.com/app/id6840987347"
+  },
+  {
+    "slug": "huntledger",
+    "name": "HuntLedger",
+    "category": "Sports",
+    "desc": "Hunt log, scouting, firearm safe, range, ballistics and solunar — offline.",
+    "appstore": "https://apps.apple.com/app/id6840993276"
+  },
+  {
+    "slug": "furkeep",
+    "name": "FurKeep",
+    "category": "Lifestyle",
+    "desc": "Pet care tracker: feeding, meds, vet, weight and health — all offline.",
+    "appstore": "https://apps.apple.com/app/id6840967356"
+  },
+  {
+    "slug": "beekeeper",
+    "name": "BeeKeeper Log",
+    "category": "Lifestyle",
+    "desc": "Beekeeping logbook: hives, inspections, varroa mites, treatments and honey. Offline.",
+    "appstore": "https://apps.apple.com/app/id6841017237"
+  },
+  {
+    "slug": "trickledger",
+    "name": "TrickLedger",
+    "category": "Card Games",
+    "desc": "Score keeper for Oh Hell, Judgement, Wizard & Pirate trick-taking games. Offline.",
+    "appstore": "https://apps.apple.com/app/id6841014387"
+  },
+  {
+    "slug": "mashnotes",
+    "name": "MashNotes",
+    "category": "Food & Drink",
+    "desc": "Homebrew recipe designer, brew-day timers, fermentation log and beer calculators.",
+    "appstore": "https://apps.apple.com/app/id6841016649"
+  },
+  {
+    "slug": "totetag",
+    "name": "ToteTag",
+    "category": "Productivity",
+    "desc": "QR labels for storage totes. Scan to see what's inside, search to find it.",
+    "appstore": "https://apps.apple.com/app/id6759206433"
+  },
+  {
+    "slug": "upside",
+    "name": "Upside",
+    "category": "News",
+    "desc": "Real good news from local newsrooms where you live. Summed up, linked, no ads.",
+    "appstore": "https://apps.apple.com/app/id6838456839"
+  },
+  {
+    "slug": "worthit",
+    "name": "Worth It",
+    "category": "Lifestyle",
+    "desc": "Rate places together: Worth It, Maybe or Skip It. See where you two agree.",
+    "appstore": "https://apps.apple.com/app/id6772850944"
+  },
+  {
+    "slug": "decoded",
+    "name": "Decoded",
+    "category": "Games",
+    "desc": "Every letter is a number. Crack the code, reveal the quote. A new puzzle daily.",
+    "appstore": "https://apps.apple.com/app/id6838428665"
+  },
+  {
+    "slug": "farkle",
+    "name": "Farkle",
+    "category": "Games",
+    "desc": "The 10,000 dice game for game night, with every roll called out loud.",
+    "appstore": "https://apps.apple.com/app/id6838118645"
+  },
+  {
+    "slug": "bullseye",
+    "name": "Bullseye",
+    "category": "Sports",
+    "desc": "Score 501, 301, Cricket and more, with checkout hints and a spoken caller.",
+    "appstore": "https://apps.apple.com/app/id6838174956"
+  },
+  {
+    "slug": "sushibowls",
+    "name": "Sushi Bowls",
+    "category": "Games",
+    "desc": "Tap each colored plate as you eat. Know your conveyor sushi bill, tip and split.",
+    "appstore": "https://apps.apple.com/app/id6774802371"
+  }
+]
