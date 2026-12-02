@@ -76,6 +76,9 @@ once `data/ios.json` contains any app with a `testflight` link. Format (same ide
 
 - `testflight` is the app's **public TestFlight link** (App Store Connect → your app →
   TestFlight → enable "Public Link" → copy). Entries without one are skipped.
+- `appstore` is a released app's **App Store page** (`https://apps.apple.com/app/id<appId>`).
+  Use this instead of `testflight` once the app is live on the App Store; the button then
+  reads "App Store". An entry needs either `appstore` or `testflight` to show.
 - `icon` is optional; defaults to `icons/<slug>.png`. Add an iOS-specific icon file if
   the iOS art differs from Android.
 

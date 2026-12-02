@@ -172,7 +172,7 @@
   </main>
 
   <section id="ios-wrap" hidden aria-label="iOS apps on TestFlight">
-    <div class="count"><span id="ios-count-n"></span>&nbsp;iOS app<span id="ios-plural">s</span> &middot; join on TestFlight (iPhone &amp; iPad)</div>
+    <div class="count"><span id="ios-count-n"></span>&nbsp;also on iOS <span id="ios-plural"></span>&middot; iPhone &amp; iPad</div>
     <main class="grid" id="ios-grid"></main>
   </section>
 
@@ -263,7 +263,7 @@
     fetch('data/ios.json', { cache: 'no-cache' })
       .then(function (r) { return r.ok ? r.json() : []; })
       .then(function (apps) {
-        apps = (apps || []).filter(function (a) { return a && a.testflight; });
+        apps = (apps || []).filter(function (a) { return a && (a.appstore || a.testflight); });
         if (!apps.length) return;
         var grid = document.getElementById('ios-grid');
         document.getElementById('ios-count-n').textContent = apps.length;
@@ -285,8 +285,8 @@
           var p = document.createElement('p'); p.className = 'desc'; p.textContent = a.desc || '';
           art.appendChild(p);
           var link = document.createElement('a'); link.className = 'optin';
-          link.href = a.testflight; link.target = '_blank'; link.rel = 'noopener';
-          link.appendChild(document.createTextNode('Join on TestFlight '));
+          link.href = a.appstore || a.testflight; link.target = '_blank'; link.rel = 'noopener';
+          link.appendChild(document.createTextNode((a.appstore ? 'App Store' : 'Join on TestFlight') + ' '));
           var arr = document.createElement('span'); arr.textContent = '↗';
           arr.setAttribute('aria-hidden', 'true'); link.appendChild(arr);
           art.appendChild(link);
