@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "surfdna",
+    "name": "SurfDNA",
+    "package": "com.chrisbaker.surfing",
+    "category": "Sports",
+    "adult": false,
+    "desc": "Private surf logbook: sessions, quiver, spots, stats and board matching."
+  },
+  {
+    "slug": "tankkeep",
+    "name": "TankKeep",
+    "package": "com.chrisbaker.aquarium",
+    "category": "Lifestyle",
+    "adult": false,
+    "desc": "Aquarium logbook: water parameters, livestock, dosing and maintenance."
+  },
+  {
+    "slug": "beekeeper",
+    "name": "BeeKeeper Log",
+    "package": "com.chrisbaker.beekeeping",
+    "category": "Lifestyle",
+    "adult": false,
+    "desc": "Beekeeping logbook: hives, inspections, varroa mites, treatments and honey."
+  },
+  {
+    "slug": "meeplenight",
+    "name": "MeepleNight",
+    "package": "com.chrisbaker.boardgamenight",
+    "category": "Board Games",
+    "adult": false,
+    "desc": "Board game collection tracker: library, play logs, scorepads, game nights."
+  },
+  {
+    "slug": "trickledger",
+    "name": "TrickLedger",
+    "package": "com.chrisbaker.cardscorer",
+    "category": "Card Games",
+    "adult": false,
+    "desc": "Score keeper for Oh Hell, Judgement, Wizard & Pirate trick-taking games."
+  },
+  {
+    "slug": "rotorbook",
+    "name": "RotorBook",
+    "package": "com.chrisbaker.dronelog",
+    "category": "Tools",
+    "adult": false,
+    "desc": "FPV flight log, LiPo battery health, maintenance and build specs for pilots."
+  },
+  {
+    "slug": "castkeep",
+    "name": "CastKeep",
+    "package": "com.chrisbaker.fishinglog",
+    "category": "Sports",
+    "adult": false,
+    "desc": "Fishing catch log, tackle box, solunar bite forecast and tournament cull."
+  },
+  {
+    "slug": "stowkeep",
+    "name": "StowKeep",
+    "package": "com.chrisbaker.homeinventory",
+    "category": "Lifestyle",
+    "adult": false,
+    "desc": "Home inventory: track belongings, values, warranties, loans and moving boxes."
+  },
+  {
+    "slug": "mashnotes",
+    "name": "MashNotes",
+    "package": "com.chrisbaker.homebrew",
+    "category": "Food & Drink",
+    "adult": true,
+    "desc": "Homebrew recipe designer, brew-day timers, fermentation log and calculators."
+  },
+  {
+    "slug": "huntledger",
+    "name": "HuntLedger",
+    "package": "com.chrisbaker.huntinglog",
+    "category": "Sports",
+    "adult": true,
+    "desc": "Hunt log, scouting, firearm safe, range, ballistics and solunar — offline."
+  },
+  {
+    "slug": "furkeep",
+    "name": "FurKeep",
+    "package": "com.chrisbaker.petcare",
+    "category": "Lifestyle",
+    "adult": false,
+    "desc": "Pet care tracker: feeding, meds, vet visits, weight and health — offline."
+  },
+  {
+    "slug": "dialedrc",
+    "name": "DialedRC",
+    "package": "com.chrisbaker.rcracing",
+    "category": "Auto & Vehicles",
+    "adult": false,
+    "desc": "RC racing garage: setups, gearing, lap times, batteries and run log."
+  },
+  {
+    "slug": "divekeep",
+    "name": "DiveKeep",
+    "package": "com.chrisbaker.scubalog",
+    "category": "Sports",
+    "adult": false,
+    "desc": "Private scuba dive logbook: dives, gear, air use and dive timers."
+  },
+  {
+    "slug": "upkeep",
+    "name": "Personal Maintenance Tracker",
+    "package": "com.chrisbaker.upkeep",
+    "category": "House & Home",
+    "adult": false,
+    "desc": "Track home maintenance: recurring tasks, due dates, service history and cost."
+  },
+  {
+    "slug": "ammoledger",
+    "name": "AmmoLedger",
+    "package": "com.chrisbaker.ammoledger",
+    "category": "Tools",
+    "adult": true,
+    "desc": "Count ammo by the case, box and round. Track lots, range days and restocks."
+  }
+]
