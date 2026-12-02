@@ -6,7 +6,7 @@ import qrcode
 
 SRC_APPS = "/Users/chrisbaker/Documents/Farkle/apps"
 OUT = "/private/tmp/claude-501/-Users-chrisbaker--claude-spares-spare-axgpmK/7b4e6a76-693a-4d3f-a1e9-2a6c1521f2c1/scratchpad/beta-swap"
-SITE_URL = "https://chrisbakerapps.com/beta-swap/"
+SITE_URL = "https://beta.chrisbakerapps.com/"
 
 os.makedirs(os.path.join(OUT, "icons"), exist_ok=True)
 os.makedirs(os.path.join(OUT, "data"), exist_ok=True)
@@ -102,7 +102,7 @@ for slug, *_ in APPS:
     og.paste(rounded(thumb, 14), (x, y), rounded(thumb, 14))
     x += ic + gap
 
-d.text((MARGIN, 560), "chrisbakerapps.com/beta-swap", font=f_url, fill=GREEN)
+d.text((MARGIN, 560), "beta.chrisbakerapps.com", font=f_url, fill=GREEN)
 og.save(os.path.join(OUT, "og-image.png"))
 
 # ---- QR code to the signup site ----
