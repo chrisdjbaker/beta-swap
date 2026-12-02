@@ -171,6 +171,11 @@
     <p class="grid-msg">Loading apps&hellip;</p>
   </main>
 
+  <section id="ios-wrap" hidden aria-label="iOS apps on TestFlight">
+    <div class="count"><span id="ios-count-n"></span>&nbsp;iOS app<span id="ios-plural">s</span> &middot; join on TestFlight (iPhone &amp; iPad)</div>
+    <main class="grid" id="ios-grid"></main>
+  </section>
+
   <section class="share">
     <img src="qr.png" alt="QR code linking to this page" width="110" height="110">
     <div>
@@ -251,6 +256,45 @@
       art.appendChild(link);
       return art;
     }
+  })();
+
+  // --- optional iOS (TestFlight) section: renders only when data/ios.json has links ---
+  (function () {
+    fetch('data/ios.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (apps) {
+        apps = (apps || []).filter(function (a) { return a && a.testflight; });
+        if (!apps.length) return;
+        var grid = document.getElementById('ios-grid');
+        document.getElementById('ios-count-n').textContent = apps.length;
+        document.getElementById('ios-plural').textContent = apps.length === 1 ? '' : 's';
+        apps.forEach(function (a) {
+          var art = document.createElement('article'); art.className = 'card';
+          var head = document.createElement('div'); head.className = 'card-head';
+          var img = document.createElement('img'); img.className = 'icon';
+          img.src = a.icon || ('icons/' + a.slug + '.png');
+          img.width = 56; img.height = 56; img.loading = 'lazy'; img.alt = a.name + ' icon';
+          var meta = document.createElement('div'); meta.className = 'meta';
+          var h = document.createElement('h3'); h.textContent = a.name; meta.appendChild(h);
+          if (a.category) {
+            var ch = document.createElement('div'); ch.className = 'chips';
+            var c = document.createElement('span'); c.className = 'chip'; c.textContent = a.category;
+            ch.appendChild(c); meta.appendChild(ch);
+          }
+          head.appendChild(img); head.appendChild(meta); art.appendChild(head);
+          var p = document.createElement('p'); p.className = 'desc'; p.textContent = a.desc || '';
+          art.appendChild(p);
+          var link = document.createElement('a'); link.className = 'optin';
+          link.href = a.testflight; link.target = '_blank'; link.rel = 'noopener';
+          link.appendChild(document.createTextNode('Join on TestFlight '));
+          var arr = document.createElement('span'); arr.textContent = '↗';
+          arr.setAttribute('aria-hidden', 'true'); link.appendChild(arr);
+          art.appendChild(link);
+          grid.appendChild(art);
+        });
+        document.getElementById('ios-wrap').hidden = false;
+      })
+      .catch(function () {});
   })();
 </script>
 </body>

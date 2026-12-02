@@ -46,7 +46,38 @@ To also put the new icon into the shared social‑preview image, run
 
 - Google Form: **Chris Baker Android Beta — Signup Form** (Anyone with the link).
 - Responses: Google Sheet **Chris Baker Android Beta — Testers**.
-- That Sheet has a custom menu **Testers export → Export emails (CSV + copy list)**
-  that gives a deduped `testers.csv` and a comma‑separated list to paste into Play’s
-  “Add email addresses” box. (Adding emails there once covers all apps via the shared
-  “Alpha Testers” list.)
+- The Sheet has a bound Apps Script (`apps-script.gs`) adding a **Testers export** menu:
+  - **Export NEW testers (not yet added)** / **Export ALL testers** — deduped
+    `testers.csv` download + a comma‑separated list to paste into Play’s “Add email
+    addresses” box. (One add covers all apps via the shared “Alpha Testers” list.)
+  - **Mark all as added on Play** — ticks the `Added?` column so NEW stays accurate.
+  - **Set up auto‑email + daily digest (run once)** — turns on: a confirmation email to
+    each new sign‑up (`sendConfirmation`), and an 8am daily digest of new sign‑ups to you
+    (`dailyDigest`). First run asks for a one‑time Google authorization.
+
+## Add an iOS (TestFlight) section
+
+The page also supports an **iOS via TestFlight** section — it appears automatically
+once `data/ios.json` contains any app with a `testflight` link. Format (same idea as
+`apps.json`, plus a public TestFlight URL):
+
+```json
+[
+  {
+    "slug": "surfdna",
+    "name": "SurfDNA",
+    "category": "Sports",
+    "desc": "One-line description.",
+    "testflight": "https://testflight.apple.com/join/XXXXXXXX",
+    "icon": "icons/surfdna.png"
+  }
+]
+```
+
+- `testflight` is the app's **public TestFlight link** (App Store Connect → your app →
+  TestFlight → enable "Public Link" → copy). Entries without one are skipped.
+- `icon` is optional; defaults to `icons/<slug>.png`. Add an iOS-specific icon file if
+  the iOS art differs from Android.
+
+`data/ios.json` currently ships as `[]` (no iOS section shown) until the public
+TestFlight links are added.
