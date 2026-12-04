@@ -70,6 +70,13 @@
     "appstore": "https://apps.apple.com/app/id6841016649"
   },
   {
+    "slug": "divekeep",
+    "name": "DiveKeep",
+    "category": "Sports",
+    "desc": "Private scuba dive logbook: dives, gear, air use and timers.",
+    "appstore": "https://apps.apple.com/app/id6840997345"
+  },
+  {
     "slug": "totetag",
     "name": "ToteTag",
     "category": "Productivity",
